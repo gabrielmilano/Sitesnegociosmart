@@ -15,9 +15,9 @@ empresa:
   cidade: "Criciúma"
   uf: "SC"
   pais: "BR"
-  telefone: "(48) 99179-5646"
-  telefone_schema: "+55-48-99179-5646"
-  whatsapp: "5548991795646"
+  telefone: "(48) 99124-1094"
+  telefone_schema: "+55-48-99124-1094"
+  whatsapp: "5548991241094"
   # E-mail oficial da Negócios Smart (rodapé e dados estruturados), confirmado em 05/10/2026.
   email: "negociosmartoficiall@gmail.com"
   instagram_url: "https://www.instagram.com/sites.negociossmart/"
